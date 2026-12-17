@@ -31,7 +31,7 @@ Sustainable development demands addressing two core challenges: mobilizing finan
 
 ## Working Papers
 
-### Cost Shocks and Production Reorganization: Evidence from India's Goods and Services Tax Reform
+### Tax Shocks and Production Reorganization: Evidence from India's Goods and Services Tax Reform
 
 With [Kashish Arora](https://kashisharora.info/) and [Jing Wu](https://www.jingwulab.org/) · Major Revision at *Management Science* · [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5830602) · [PDF](/files/gst.pdf)
 
